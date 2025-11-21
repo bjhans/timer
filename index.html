@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpinTimer - Interval Circuit Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>SpinTimer</h1>
+      <p class="subtitle">40s work · 20s rest · 3 rounds · 5 exercises</p>
+    </header>
+
+    <main class="timer-panel">
+      <div class="status-label" id="statusLabel">Ready</div>
+      <div class="exercise-name" id="exerciseName">Press Start</div>
+      <div class="time-display" id="timeDisplay">40</div>
+
+      <div class="meta-row">
+        <div class="meta-item">
+          <span class="meta-label">Round</span>
+          <span class="meta-value" id="roundInfo">0 / 3</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Exercise</span>
+          <span class="meta-value" id="exerciseInfo">0 / 5</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Phase</span>
+          <span class="meta-value" id="phaseInfo">—</span>
+        </div>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">Start</button>
+        <button id="pauseBtn" class="btn">Pause</button>
+        <button id="resetBtn" class="btn secondary">Reset</button>
+      </div>
+    </main>
+
+    <section class="exercise-list">
+      <h2>Workout Circuit</h2>
+      <ol>
+        <li>Goblet Squat</li>
+        <li>Push-Ups</li>
+        <li>Bent-Over Row</li>
+        <li>Hip Hinge / Deadlift</li>
+        <li>Plank / Dead Bug</li>
+      </ol>
+      <p class="hint">
+        Tip: Load this page on your Roku or TV browser for a big-screen timer.
+      </p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
